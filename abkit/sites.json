@@ -5,5 +5,7 @@
   "instagram": {"name": "Instagram", "url": "https://www.instagram.com/"},
   "threads": {"name": "Threads", "url": "https://www.threads.net/"},
   "shopee": {"name": "Shopee", "url": "https://shopee.vn/"},
-  "google": {"name": "Google", "url": "https://www.google.com/"}
+  "google": {"name": "Google", "url": "https://www.google.com/"},
+  "flow": {"name": "Google Flow", "url": "https://flow.google.com/"},
+  "aistudio": {"name": "Google AI Studio (tạo giọng)", "url": "https://aistudio.google.com/generate-speech"}
 }
