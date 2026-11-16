@@ -42,6 +42,10 @@ Lần đầu, Claude Code tự tải agent-browser và kiểm tra (khoảng 3 gi
 
 Dữ liệu nằm ở `%LOCALAPPDATA%\agent-browser-own-profile\` (macOS: `~/Library/Application Support/agent-browser-own-profile/`): hồ sơ Chrome, kết quả, nhật ký. Cập nhật plugin không làm mất dữ liệu: `/plugin update agent-browser-own-profile`.
 
+## Dùng với Google Antigravity
+
+Antigravity không cài plugin của Claude Code, nên dùng theo cách khác: tải repo (Code, Download ZIP), giải nén vào thư mục `cong-cu/agent-browser-own-profile` trong dự án, chép thư mục `skills/agent-browser-own-profile` vào `.agents/skills/` của dự án, rồi nhờ Agent chạy `setup`. Các bước và câu lệnh mẫu: [docs/08](docs/08_dung-voi-antigravity.md).
+
 ## agent-browser được tích hợp thế nào
 
 Repo **không chứa sẵn** file chạy của agent-browser và học viên **không phải tự tải**. Lần chạy đầu, `abkit/install.py` tự tải đúng bản 0.42.0 từ [trang phát hành chính thức của Vercel Labs](https://github.com/vercel-labs/agent-browser/releases/tag/v0.42.0) (Windows khoảng 19 MB), đối chiếu mã SHA-256 ghi sẵn trong code, sai thì bỏ file. Cách này giữ repo nhẹ và mọi học viên chạy cùng một bản đã được kiểm thử. agent-browser phát hành theo giấy phép Apache-2.0.
@@ -89,6 +93,7 @@ Mặc định công cụ tự mở Chrome riêng với hồ sơ đã đăng nh�
 5. [Xử lý lỗi](docs/05_xu-ly-loi.md)
 6. [So sánh với bản cũ và giới hạn đã biết](docs/06_so-sanh-va-gioi-han.md)
 7. [Kịch bản chạy Shopee](docs/07_kich-ban-shopee.md)
+8. [Dùng với Google Antigravity](docs/08_dung-voi-antigravity.md)
 
 ## Kiểm thử
 

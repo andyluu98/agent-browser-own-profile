@@ -7,10 +7,17 @@ description: Điều khiển Chrome đã đăng nhập của người dùng qua 
 
 ## Chạy lệnh
 
-Thư mục plugin là hai cấp trên thư mục của skill này. Gọi:
+Tìm thư mục công cụ (thư mục chứa `run.bat` và `abkit/`) theo thứ tự:
 
-- Windows: `"<thư mục plugin>\run.bat" <lệnh> <tham số>`
-- macOS: `"<thư mục plugin>/run.sh" <lệnh> <tham số>`
+1. Claude Code, cài làm plugin: hai cấp trên thư mục của skill này.
+2. Antigravity, skill chép vào `.agents/skills/` của dự án: `cong-cu/agent-browser-own-profile/` trong thư mục dự án. Không thấy thì hỏi người dùng đã giải nén bộ công cụ ở đâu (hướng dẫn: `docs/08_dung-voi-antigravity.md` trong thư mục công cụ).
+
+Gọi:
+
+- Windows: `"<thư mục công cụ>\run.bat" <lệnh> <tham số>`
+- macOS: `"<thư mục công cụ>/run.sh" <lệnh> <tham số>`
+
+Trong Antigravity, mỗi lệnh Terminal cần người dùng cho phép: nói rõ lệnh làm gì trước khi xin. Công cụ tự ghi hồ sơ Chrome, kết quả, nhật ký vào thư mục dữ liệu riêng (đường dẫn bên dưới). Agent chỉ đọc file kết quả, nhật ký khi cần; không sửa, không chép hồ sơ Chrome vào dự án.
 
 Lần đầu: chạy `setup`, phải in "SẴN SÀNG". Báo "CHƯA CÓ PYTHON 3.11+" thì hướng dẫn người dùng cài Python (chọn "Add python.exe to PATH") rồi chạy lại.
 
